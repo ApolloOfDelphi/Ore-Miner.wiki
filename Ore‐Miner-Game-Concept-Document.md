@@ -1,4 +1,5 @@
-# Ore Miner
+![36e7439c8e9c1c840a2be508d4e18390](https://github.com/ApolloOfDelphi/Ore-Miner/assets/122477625/34310f54-f9dd-4223-a2ad-fc9c433a25b1)
+
 Made by Luke Zimmerer
 
 Last Update: 10/27/23
