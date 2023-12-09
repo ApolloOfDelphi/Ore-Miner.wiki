@@ -7,6 +7,7 @@ Last Update: 10/27/23
 # Game Overview
 Ore Miner is a strategy puzzle game. The game is a part of the peggle-like genre such as Peggle or Pegglin. In this game, you have control of 10 different razors which you have to drop and harvest as much ore as you can to get the highest score. Clear the level by getting all gold ore pieces. 
 ![Capture](https://github.com/ApolloOfDelphi/Ore-Miner/assets/122477625/b67dbef8-cee3-4818-9c6b-4cc4793e6109)
+X statement: Make sure to get up and get down to work in this peg-based puzzle game! Can you drop your way into making a fortune?
 
 # Game Features
 * The Razor which you can drop
